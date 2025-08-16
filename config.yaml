@@ -1,0 +1,9 @@
+model: llama3.1
+temperature: 0.2
+max_tokens: 2048
+
+embeddings_model: sentence-transformers/all-MiniLM-L6-v2
+
+chunk_size: 800
+chunk_overlap: 120
+top_k: 5

@@ -1,0 +1,17 @@
+# Core
+langchain>=0.2.15
+langchain-community>=0.2.12
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.1
+pyyaml>=6.0.2
+pydantic>=2.7.0
+tqdm>=4.66.5
+rich>=13.7.1
+
+# LLM (local)
+ollama>=0.3.1
+
+# Optional loaders (install if you need PDF, HTML, etc.)
+# unstructured>=0.15.0
+# pdfminer.six>=20231228
+# beautifulsoup4>=4.12.3
